@@ -5,12 +5,13 @@ const withNextra = nextra({
   themeConfig: './theme.config.jsx'
 })
 
-// GITHUB_PAGES=true는 Pages 배포 워크플로우에서만 설정한다.
-// github.io는 /<repo>/ 하위 경로로 서빙되므로 그때만 basePath를 붙인다.
-const isGitHubPages = process.env.GITHUB_PAGES === 'true'
+// 문서는 사내 로그인 뒤 https://agent.hecto.co.kr/docs/<사이트>/ 에서 서빙한다.
+// agent 저장소의 scripts/pack-docs.sh 가 DOCS_BASE_PATH=/docs/<사이트> 로 빌드해 agent 에 넣는다.
+// 로컬 미리보기(npm run dev)는 basePath 없이 / 에서 뜬다.
+const basePath = process.env.DOCS_BASE_PATH || undefined
 
 export default withNextra({
   output: 'export',
   images: { unoptimized: true },
-  ...(isGitHubPages ? { basePath: '/hecto-hai' } : {})
+  ...(basePath ? { basePath } : {})
 })
