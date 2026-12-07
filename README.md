@@ -1,6 +1,6 @@
 # hecto-hai — 사내 AI(HAI)를 Claude 에 연결하는 플러그인
 
-**사용법 문서: https://hectoadmin.github.io/hecto-hai** (설치·따라 하기·문제 해결)
+**사용법 문서: https://agent.hecto.co.kr/docs/hai/** (사내 로그인 필요 — 설치·따라 하기·문제 해결)
 
 문서·스캔본·녹음을 **사내 AI 가 먼저 읽고**, Claude 에는 개인정보를 가린 글이나 사내 AI 의 답만 넘깁니다.
 "보안 때문에 Claude 에 파일을 못 넣는다"는 경우와, 사내 AI 가 있어도 어떻게 쓸지 모르는 경우를 위해 만들었습니다.
@@ -73,7 +73,7 @@ Node.js 가 없으면 보호 훅이 돌지 못해 **파일 읽기·명령이 모
 3. 예약·알림을 쓰면 패널 설정의 **닫혀 있어도 바로 실행**을 켭니다.
 4. 민감한 폴더는 보호 폴더로 지정하고 `/hai:protect` 를 실행합니다.
 
-자세한 순서는 [설치 문서](https://hectoadmin.github.io/hecto-hai/install)에 있습니다.
+자세한 순서는 [설치 문서](https://agent.hecto.co.kr/docs/hai/install)에 있습니다.
 
 ## 무엇을, 어떻게 가리나
 
