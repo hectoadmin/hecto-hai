@@ -20,7 +20,7 @@
     "postcss": "^8.5.23",
     "sharp": "^0.35.5",
     "source-map-js": "^1.2.2",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.1",
     "katex": "^0.18.2",
     "gray-matter": {
       "js-yaml": {
